@@ -1,5 +1,15 @@
 # redgifs-dl
-A command line tool to download videos from redgifs.com
+A command line tool to download videos from `redgifs.com`.
+
+![Redgifs-Downloader-Logo](./docs/img/redgifs-downloader-logo.png)
+
+> **Sounds available!**
+> * Refactored the code for current RG endpoint
+> * Added media sound support
+> * Added download live progress
+> * Cleaned the code
+> 
+> Version: 1.0.0
 
 ## Installation
 
@@ -9,7 +19,7 @@ cd redgifs
 chmod +x redgifs.py
 ./redgifs
 ```
-or
+or simply:
 ```shell
 wget https://raw.githubusercontent.com/TadavomnisT/redgifs-downloader/main/redgifs.py
 python redgifs.py
@@ -91,3 +101,6 @@ When `--no-save` flag is used it returns the MP4 URL of the video/videos instead
 
 ### `--quite`
 Using this flag does not show verbose outputs.
+
+## License
+I forked the repo from https://github.com/clawknot/redgifs, but that code has changed alot. Matter of fact, I had to start from scrach, but I keep the project loyal to original MIT license.
