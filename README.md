@@ -22,7 +22,7 @@ You can now route every request the script makes — watch page, API calls and t
 * All requests share one opener, so the temporary API token stays valid: the same proxy exit IP and User-Agent are used for the token request, the API call and the media download.
 * The standard `HTTP_PROXY` / `HTTPS_PROXY` environment variables keep working (urllib picks them up by itself); `--proxy` / `REDGIFS_PROXY` take precedence over them.
 
-## What changed in 1.6.0 (API fix)
+## What changed in 2.0.0 (API fix)
 
 RedGifs changed their API, which broke the downloader. This release fixes it:
 
