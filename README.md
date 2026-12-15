@@ -10,9 +10,9 @@ A command line tool to download videos from `redgifs.com`.
 > * Added proxy support (HTTP/HTTPS and SOCKS)
 > * Cleaned the code
 > 
-> Version: 1.7.0
+> Version: 3.0.0
 
-## What changed in 1.7.0 (proxy support)
+## What changed in 3.0.0 (proxy support)
 
 You can now route every request the script makes — watch page, API calls and the media download — through a proxy:
 
